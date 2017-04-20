@@ -1,0 +1,26 @@
+# Java
+We develop our code in java, to be able to do this on our macs we need java 1.8, (Which is _**SOMETIMES**_ available on Self Service)this page will explain how to manually install JDK 1.8 onto a mac with restricted access.
+
+## Pre-Setup
+For this we are going to need to be able to view hidden files and folders, to enable this option open `/Applications/Utilities/Terminal.app` and run the command `defaults write com.apple.finder AppleShowAllFiles YES`, once you have run that command you can close Terminal (`Cmd + Q`), then hold the `Alt/Option` key and right click on `Finder.app`, then select relaunch.
+
+We will also need an application called `Pacifist` you can download the latest version [here](https://www.charlessoft.com/cgi-bin/pacifist_download.cgi?type=zip).  
+
+For the rest of this guide we will need some basic variables, when referenced they will be encased with percent symbols `%`.  
+The first variable we will need is `%USER%`, this will be your username (most likely your student ID).  
+The second variable we will need `%USER_DIR%`, this will be defined as `/Users/%USER%/`.
+
+
+## Eclipse
+First we need to have eclipse installed Eclipse, you can either use the one in self service or download the latest version manually.  
+You can manually download Eclipse by going to the [Eclipse Download Page](http://www.eclipse.org/downloads/eclipse-packages/) and downloading the latest `Eclipse IDE for Java EE Developers`. Extract the archive with `Archive Utility.app` or any archive expansion program. We are going to put Eclipse in our user applications folder, to do this open finder and go to `%USER_DIR%`, you do this by pressing `Shift + Cmd + G` and entering `%USER_DIR%`, this will take you to your user directory, inside this folder open the folder `Applications` if this folder does not exist create a new folder by selecting the gear at the top of the finder window and clicking `New Folder`. Move `Eclipse.app` from your downloads folder into `%USER_DIR%/Applications/`.
+
+## Java
+To get the latest JDK go to the [JDK downloads page](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).  
+We will now define a new variable, it is `%MAJOR_MINOR%`, which is defined as the name of the java version, you can find it by looking at the top of the first download box, after `Java SE Development Kit ` are 4-5 characters, that is the definition for this variable. Another definition is `%JAVA_VERSION_0%`, it is defined similarly to %MAJOR_MINOR% except the `u` is replaced with an underscore (`_`) and we put `1.` at the beginning and `.0` before the underscore (`_`).  Another definition is `%JAVA_VERISION_1%` which is the same as `%JAVA_VERSION_0%` except without an underscore.  
+In the first download box select the radio button `Accept License Agreement` and then download `jdk-%MAJOR_MINOR%-macosx-x64.dmg`, open the dmg and drag the pkg file into your downloads folder. Another variable we will need is `%PKG_FILE%` which is the name of the pkg file you just extracted. Run the application [`Pacifist`](#pre-setup), wait the required 15 seconds and then click `Not Yet`, click on `Open Package` direct it to your downloads folder (`%USER_DIR%/Downloads`) and open the `%PKG_FILE%`, Right-Click `Contents of %PKG_FILE%` and click on `Extract to Custom Location` and navigate it to your downloads folder (`%USER_DIR%/Downloads`) and click `Choose`, deselect `Use Administrator Privileges` and click `Extract`. Rename the extracted folder to `java` and move it to `%USER_DIR%`. Inside `%USER_DIR%/Library/` (if the folder does not exist, create it), create a new folder named `Java`, and copy the folder `%USER_DIR%/Java/jdk%VERSION_NUMBER_1% Folder` into `%USER_DIR%/Library/Java/` (`~/java/` is a backup folder, you can delete it when you are done if you would like), we now have to rename the `%USER_DIR%/Library/Java/jdk%VERSION_NUMBER_1% Folder` to `%USER_DIR%/Library/Java/jdk%VERSION_NUMBER_0%`. Open `%USER_DIR%/.bash_profile` using `/Applications/TextEdit.app`, we are going to add two lines to this file they are `export JAVA_HOME="%USER_DIR%/Library/Java/%JAVA_VERSION_0%/Contents/Home/"`, `export PATH="$JAVA_HOME:$PATH"` make sure to add a new line at the end of the file and then save it. To update terminal we are going to run the command `source %USER_DIR%/.bash_profile` in `/Applications/Utilities/Terminal.app`
+
+__Aliases do NOT work in Shell Scripts.__
+
+## Eclipse P2
+~~We now need to tell Eclipse where our JDK is located, to do this we need to go to `~/Applications` then Right-Click on `Eclipse.app` and select `Show Package Contents` navigate into `Contents` and open the file `Info.plist` (`/Applications/TextEdit.app` works but `TextWrangler` from Self-Service is better), scroll down until you see `<key>Eclipse</key>`, below `<array>` add the line `<string>-vm</string><string>%USER_DIR%/Library/Java/jdk%JAVA_VERSION_0%/Contents/Home/bin/java</string>`. Eclipse should now be able to launch use Java 8 as the default java version.~~ Now you can install the [`FRC Java Plugins`](https://wpilib.screenstepslive.com/s/4485/m/13809/l/599681-installing-eclipse-c-java).
