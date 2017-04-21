@@ -21,3 +21,20 @@ To deploy code
 
 2b. To deploy with gradle, `./gradlew deploy --offline`
 
+## Help! It gave me an error about something with "auth" inside it!
+
+See [this article](https://github.com/Team-2502/TeamWiki/wiki/Deploying-to-a-roboRIO-with-a-password) for a fix
+
+## Help! It broke the pipe!
+
+Try again
+
+## Help! I tried 3 times and I can't deploy
+
+If it gives you errors pointing to files that are definitely ours, then there is a bug in our code.
+
+If it doesn't try 
+
+* Powercycling the robot
+
+* Connecting via a different way
