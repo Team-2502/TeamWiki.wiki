@@ -6,7 +6,7 @@ In this wiki page, I present 5 easy ways to make it clear what your thing does, 
 
 # JavaDoc
 
-The JavaDoc is a useful tool that can explain a method when you mouse over it in Eclipse (and perhaps IntelliJ). 
+The JavaDoc is a useful tool that can explain a method when you mouse over it in Eclipse. To do so in IntelliJ, the setting is found under `Editor -> General -> Other -> Show quick documentation on mouse move`.
 
 ## Adding a JavaDoc to your class methods
 
@@ -34,7 +34,7 @@ and we want to add a JavaDoc to it. To do so, before each constructor and method
 
     /**
 
-and press enter. In Eclipse, this automatically fills out the comment for the javadoc. If we did this for all the constructors and methods in Wiki.java, we would have
+and press enter. In Eclipse and IntelliJ, this automatically fills out the comment for the javadoc. If we did this for all the constructors and methods in Wiki.java, we would have
 
 
     public class Wiki
