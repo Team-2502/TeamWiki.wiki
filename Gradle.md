@@ -12,15 +12,36 @@ Whenever you see `gradlew` it is a reference to a different command, the definit
   * `bash gradlew`
 
 Use the appropiate choice when executing these commands.  
+
 Run `gradlew tasks` for information on the possible tasks to run with gradle.  
-To access a directory through the command line on Windows open directory in explorer and `Shift + Right-Click` and select `Open command window here.` and on mac run `/Applications/Utilities/Terminal.app` and `cd` into the directory or in `System Preferences` go to `Keyboard -> Shortcuts -> Services` and check the box for `New Terminal at Folder`, then `Right-Click` the folder in finder and `Services -> New Terminal at Folder`. If you get the error while running `Unsupported major.minor version 52.0` or `No Java runtime present, requesting install.` then you need to read the instructions from top to bottom not skipping any steps.
+
+### Opening command line on windows
+
+To access a directory through the command line on Windows open directory in explorer and `Shift + Right-Click` and select `Open command window here.
+
+### Opening command line on Mac
+
+Run `/Applications/Utilities/Terminal.app` and `cd` into the directory. 
+
+### Opening command line on Linux
+
+If you have linux, you should know how to do this for your particular distro.
 
 ## Setup
-Clone this project using [Github Desktop](https://desktop.github.com/).  
-Open the directory from the command line and run `gradlew eclipse` for the Eclipse environment or `gradlew idea` for the Intellij Idea environment, to open the eclipse environment open eclipse and import the project, for the Intellij Idea environment open the file called 'RobotCode2017.ipr'.
+
+### Setup setup
+Clone this project using either the `git` command line tool or [Github Desktop](https://desktop.github.com/).  
+
+Open the directory of the robot code from the command line and run `gradlew eclipse` to prepare the project for the Eclipse environmentm or `gradlew idea` to preparefor the Intellij Idea environment.
+
+### Importing into Eclipse
+Open eclipse and import the project.
+
+### Importing into IntelliJ Idea
+Open the file called 'RobotCode2017.ipr'.
 
 ## Build
-Open the directory from the command line and run 'gradlew build'
+Open the directory from the command line and run `gradlew build`
 
 ## Build & Deploy
-Open the directory from the command line and run 'gradlew deploy'
+Open the directory from the command line and run `gradlew deploy`
