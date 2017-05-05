@@ -17,3 +17,7 @@ This allows the deploy process to use the password to SSH into the roboRIO.
 ## What to do when Donovan removes the password
 
 Do step 1 and revert the change made in step 2
+
+## How to remove password from RoboRIO
+
+Ask Michael to re-image to RoboRIO.
