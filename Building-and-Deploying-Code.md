@@ -1,25 +1,29 @@
 # Building Code
 
-There are 2 ways to build and deploy 
+"Building and deploying" is the process where we programmers download code to the robot from our computers. Typically, "*building*" code implies that you are compiling it --making sure there are no syntactical errors--, while "*deploying*" code implies that you are downloading it to a robot.
+
+### There are 2 ways to build and deploy code to the robot (both of which will also try to *deploy*):
 
 1. Standard Ant Build
-1. Gradle Build
+2. Gradle Build
 
 If you are *just building* your code to see if it compiles, run
 
 `./gradlew build`
 
-in the terminal while inside the directory of the robot code for Gradle build, or select the correct build target for the standard Ant build
+in the Terminal while inside the directory of the robot code for Gradle build, or select the correct build target for the standard Ant build
 
 # Deploying Code
 
-To deploy code
+To deploy (download) code to a robot:
 
-1. Turn on and connect to robot.
+1. Turn on the robot. You will have to wait a while for electronics to start up.
 
-2a. To deploy with ant, select the 'deploy' target
+2. Connect to the router. Each robot is equipped with a wireless network router that you can connect to via Wi-Fi. 
 
-2b. To deploy with gradle, `./gradlew deploy --offline`
+3a. To deploy with ant, select the 'deploy' target.
+
+3b. To deploy with gradle, open the Terminal, use `cd` to get to the directory that your software is locally stored, then run `./gradlew deploy --offline`
 
 ## Help! It gave me an error about something with "auth" inside it!
 
