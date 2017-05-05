@@ -43,5 +43,8 @@ Open the file called 'RobotCode2017.ipr'.
 ## Build
 Open the directory from the command line and run `gradlew build`
 
-## Build & Deploy
+## Deploy
 Open the directory from the command line and run `gradlew deploy`
+
+## Build & Deploy
+Open the directory from the command line and run `gradlew build deploy`
