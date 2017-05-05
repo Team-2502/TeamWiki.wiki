@@ -21,6 +21,6 @@ cd to the location of the script `cd $HOME/Downloads`
 
 `./install.rb`
 
-## Homebrew is now installed
+### Homebrew is now installed
 
 [Original Source](https://superuser.com/a/881681/630696)
