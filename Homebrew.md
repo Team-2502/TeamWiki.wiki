@@ -5,7 +5,7 @@ Homebrew is
 
 * Like `macports` except it isn't
 
-* Like `apt` if `apt` was for macOS
+* Like `apt` or `yum` if they were for macOS
 
 * Lit AF
 
