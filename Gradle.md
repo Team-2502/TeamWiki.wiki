@@ -1,4 +1,4 @@
-# [We no longer use Gradle. Please use updated wiki!](https://github.com/Team-2502/UpdatedRobotCode2017/wiki/Building-and-Deploying-Code) 
+# [We no longer use Gradle. Please use updated wiki!](https://github.com/Team-2502/TeamWiki/wiki/Building-and-Deploying-Code) 
 # Gradle
 [Gradle](http://gradle.org/) is a build assistant which has the ability to streamline the build process by running multiple tasks on build (e.g. Compiling the Code, Creating JavaDoc, Pushing Jars to Download Page. All in one command) as well as interfacing with maven to easily download dependencies.
 
