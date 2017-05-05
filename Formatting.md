@@ -3,7 +3,7 @@ Formatting is an important thing to do to keep all code organized. The following
 
 
 ## Naming Conventions
-CamelCase is a term used to define how to declare variable names, the important part of it are the `c`'s, the denote whether the first character of each word should be uppercase or lowercase, also not other characters like an underscore (`_`).  
+CamelCase is a term used to define how to declare variable names, the important part of it are the `c`'s, the denote whether the first character of each word should be uppercase or lowercase, also note other characters like an underscore (`_`).  
 Examples:
 * `CamelCase`: `HelloWorld`
 * `camelCase`: `helloWorld`
@@ -17,7 +17,7 @@ Command classes (classes that extend `edu.wpi.first.wpilibj.command.Command`) sh
 Subsystem Classes (classes that extend `edu.wpi.first.wpilibj.command.Subsystem`) should have their name suffixed with `Subsystem`.  
 
 ## Spacing
-There should not be a space between a call and the opening parentheses (e.g. a(), if(), else if(), switch(), etc).  
+There should not be a space between a call and the opening parentheses (e.g. `a()`, `if()`, `else if()`, `switch()`, etc).  
 Tabs should be converted to 4 spaces. **Never use the Tab Character.**
 
 ## Brackets
@@ -66,10 +66,12 @@ Avoid using `static` imports. It causes confusion when trying to read code and t
 
 ## Other
 If a method overrides a super method, annotate it with `@Override`.  
-We will use pre-increment and pre-decrement. e.g. `++i` and `--i` instead of `i--` and `i++`.  
-Whenever possible, ensure type safety.
-Whenever you do not want a variable or method to return `null`, annotate it with `@org.jetbrains.annotations.NotNull`. When a variable or method can be null, annotate it with `@org.jetbrains.annotations.Nullable`.  
+In general we will use pre-increment and pre-decrement. e.g. `++i` and `--i` instead of `i--` and `i++`, there are some special cases where you want to use post-increment and post-decrement.  
+Whenever possible, ensure type safety. 
 We use methods, not functions. Get the name right.
+
+__This part is now Deprecated__  
+Whenever you do not want a variable or method to return `null`, annotate it with ~~`@org.jetbrains.annotations.NotNull`~~ `@javax.annotation.Nonnull` from (`com.google.code.findbugs:jsr305`). When a variable or method can be null, you can annotate it with ~~`@org.jetbrains.annotations.Nullable`~~ `@javax.annotation.Nullable` from (`com.google.code.findbugs:jsr305`). 
 
 ***
 _Formatting standards are subject to change_
