@@ -40,6 +40,9 @@ Open eclipse and import the project.
 ### Importing into IntelliJ Idea
 Open the file called 'RobotCode2017.ipr'.
 
+## Downloading natives
+Connect to the internet then open the directory from the command line and run `gradlew resolveNativeDeps`
+
 ## Build
 Open the directory from the command line and run `gradlew build`
 
