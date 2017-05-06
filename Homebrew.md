@@ -23,6 +23,8 @@ Open Terminal and execute the following commands
 
 `echo 'export PATH=$HOME/usr/local/bin:$HOME:$PATH' >> ~/.bash_profile`
 
+`source $HOME/.bash_profile`
+
 cd to the location of the script `cd $HOME/Downloads`
 
 `chmod +x install.rb`
