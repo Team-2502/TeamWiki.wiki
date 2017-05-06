@@ -19,9 +19,7 @@ Set `YOUR_HOME` in the script to `YOUR_HOME = '$HOME'`
 
 Open Terminal and execute the following commands
 
-`mkdir $HOME/usr`
-
-`mkdir $HOME/usr/local`
+`mkdir -p $HOME/usr/local`
 
 `echo 'export PATH=$HOME/usr/local/bin:$HOME:$PATH' >> ~/.bash_profile`
 
