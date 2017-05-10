@@ -6,7 +6,7 @@ In this wiki page, I present 5 easy ways to make it clear what your thing does, 
 
 # JavaDoc
 
-The JavaDoc is a useful tool that can explain a method when you mouse over it in Eclipse. To do so in IntelliJ, the setting is found under `Editor -> General -> Other -> Show quick documentation on mouse move`.
+The JavaDoc is a useful tool that can explain a method when you mouse over it in Eclipse. To do so in IntelliJ, the setting is found under `Editor -> General -> Other -> Show quick documentation on mouse move`. Alternatively, look at your keymap and remember the key for showing documentation. 
 
 ## Adding a JavaDoc to your class methods
 
