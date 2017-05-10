@@ -1,4 +1,3 @@
-# [We no longer use Gradle. Please use updated wiki!](https://github.com/Team-2502/TeamWiki/wiki/Building-and-Deploying-Code) 
 # Gradle
 [Gradle](http://gradle.org/) is a build assistant which has the ability to streamline the build process by running multiple tasks on build (e.g. Compiling the Code, Creating JavaDoc, Pushing Jars to Download Page. All in one command) as well as interfacing with maven to easily download dependencies.
 
@@ -32,13 +31,13 @@ If you have linux, you should know how to do this for your particular distro.
 ### Setup setup
 Clone this project using either the `git` command line tool or [Github Desktop](https://desktop.github.com/).  
 
-Open the directory of the robot code from the command line and run `gradlew eclipse` to prepare the project for the Eclipse environmentm or `gradlew idea` to preparefor the Intellij Idea environment.
+Open the directory of the robot code from the command line and run `gradlew eclipse` to prepare the project for the Eclipse environment or `gradlew idea` to prepare for the Intellij Idea environment.
 
 ### Importing into Eclipse
 Open eclipse and import the project.
 
 ### Importing into IntelliJ Idea
-Open the file called 'RobotCode2017.ipr'.
+Open the file called '<RepositoryName>.ipr'.
 
 ## Downloading natives
 Connect to the internet then open the directory from the command line and run `gradlew resolveNativeDeps`
