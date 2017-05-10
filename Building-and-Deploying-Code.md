@@ -9,17 +9,19 @@
 
 If you are *just building* your code to see if it compiles, run
 
-`./gradlew build`
+`./gradlew build` 
 
-in the Terminal while inside the directory of the robot code for Gradle build, or select the correct build target for the standard Ant build
+in the Terminal while inside the directory of the robot code for Gradle build, or select the "compile" target for the standard Ant build
 
 # Deploying Code
 
 To deploy (download) code to a robot:
 
+0. (Gradle Only): Run `./gradlew resolveNativeDeps`. This will ensure that you have all the libraries prepared for deploying with Gradle. This will download updated versions of the libraries, so make sure that you're connected to the internet.
+
 1. Turn on the robot. You will have to wait a while for electronics to start up.
 
-2. Connect to the router. Each robot is equipped with a wireless network router that you can connect to via Wi-Fi. 
+2. Connect to the router. Each robot is equipped with a wireless network router that you can connect to via Wi-Fi, unless you are at competition, in which case an wired connection is required.
 
 3a. To deploy with ant, select the 'deploy' target.
 
@@ -43,6 +45,6 @@ If it doesn't try
 
 * Connecting via a different way
 
-## Help! I can SFTP PUT
+## Help! I can't SFTP PUT
 
 If you are using Gradle and it says something like `Failed SFTP PUT: %PATH_TO_PROJECT%/build/libs/%JAR_NAME%.jar -> Remote3:/home/lvuser`, then check [this](https://github.com/Open-RIO/GradleRIO/issues/36).
