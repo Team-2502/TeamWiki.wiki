@@ -1,8 +1,14 @@
-# Commits
-
 # Branching
 
-# Issues and Milestones
-If you want to fix an issue create a new branch and name it 'name-**[what issue is]**-issue'. You would then commit all of your changes to fix this issue to the branch and submit a [Pull Request](https://github.com/Team-2502/RobotCode2016/compare) to merge the issue branch with the master/development branch together, once you have completed all the patches. In the description of the pull request/commits, you would include 'fixed issue-**[ISSUE_NUMBER]**' along with a short description. [ISSUE_NUMBER] can be found in right below the issue name in [Issues](https://github.com/Team-2502/RobotCode2016/issues)
+You should have a personal branch called `develop-<github-username>`. You will merge this into `develop` when appropriate, and `develop` will be merged into `master` when appropriate. 
 
-# Other
+If you are working on a feature with someone else, make a new branch for it.
+
+# Deploying
+
+At competition, 
+
+* Deploy from the most trusted branch. In 2017 post-Duluth, this was `develop-ritikm`. The only reason you are deploying from this branch is because people are people and are bad about merging tested changes.
+
+* Deploy from master, *preferably*. Of course, people won't merge and master will contain code from 2014 when we still used cRIO's.
+
