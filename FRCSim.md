@@ -1,1 +1,0 @@
-# Installing FRCSim for OSX
