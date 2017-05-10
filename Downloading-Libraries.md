@@ -1,6 +1,8 @@
 # How to install the NavX libraries to your computer
 
-So you want to work with the NavX stuff.
+So you want to work with the NavX stuff. If you have gradle, just do `./gradle resolveNativeDeps` and you should be on your way.
+
+Otherwise, ...
 
 ## Step 1: Download and Extract
 
