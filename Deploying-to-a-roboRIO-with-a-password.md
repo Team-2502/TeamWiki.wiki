@@ -20,4 +20,4 @@ Do step 1 and revert the change made in step 2
 
 ## How to remove password from RoboRIO
 
-Ask Michael to re-image to RoboRIO.
+Re-image the RoboRIO. Preferably, you'd get an experienced person to do it for you if you are not experienced. If you aren't, and go ahead with it anyways, and brick the RoboRIO, it's ok. We can fix a bricked RoboRIO. Make sure to go to ScreenSteps for instructions!
