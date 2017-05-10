@@ -1,5 +1,19 @@
 # Joysticks
 
+These are the classes where you can get the info of the joystick
+
+Some useful methods
+
+* getRawButton(int)
+
+* getX
+
+* getY
+
+* getZ
+
+That last one will either return the rotation of the joystick (Function joystick) or the value of the slider (drive sticks).
+
 # Buttons
 
 ## Creating Buttons
