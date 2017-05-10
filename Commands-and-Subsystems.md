@@ -3,8 +3,7 @@ Commands are used to control the robot, they activate [Subsystems](#Subsystems) 
 
 ## Command Types
 
-There are 4 types of command: `CommandGroup`, `InstantCommand`, `Command`, and `TimedCommand`.
-
+There are 4 types of command: `CommandGroup`, `InstantCommand`, `Command`, and `TimedCommand
 ### InstantCommand
 
 `InstantCommand` has `protected boolean isFinished() { return true; }` by default. You can put the thing you want to do inside `initialize`. Very useful for setting pneumatic, running motors for `Button.whileHeld`, etc
@@ -15,7 +14,7 @@ There are 4 types of command: `CommandGroup`, `InstantCommand`, `Command`, and `
 
 ### CommandGroup
 
-What if you could run a bunch of commands one after another and maybe even simultaneously? This is what `CommandGroups` are. They do not have any abstract methods, and have the `addSequential()` and `addParallel()` methods. Consult [Consult ScreenSteps for more info.](https://wpilib.screenstepslive.com/s/3120/m/7952/l/80210-creating-groups-of-commands)
+What if you could run a bunch of commands one after another and maybe even simultaneously? This is what `CommandGroups` are. They do not have any abstract methods, and have the `addSequential()` and `addParallel()` methods. [Consult ScreenSteps for more info.](https://wpilib.screenstepslive.com/s/3120/m/7952/l/80210-creating-groups-of-commands)
 
 These are very helpful for autonomous, where you can break all the subroutines into different commands that can be used in multiple autonomous command groups.
 
