@@ -34,7 +34,7 @@ if(x) {
 }
 ```
 
-Line folding is allowed for simple statements.
+Single line statements is allowed for simple statements.  
 ```java
 // OK
 if(x) {}
@@ -45,6 +45,7 @@ new AbstractObject() { };
 
 // NOT OK
 if(x) { ++y; return; }
+if(x) {return;}
 new AbstractObject() { void test() {} };
 ```
 
@@ -57,8 +58,8 @@ Line folding is optional. Generally, it is preferred to not have line folding.
   * Strings (If you do line wrap, remember to close each line and open each line with a `"` and to use the `+` character between the lines.)
 
 ## OI
-OI contains only static variables. Reference them with `com.team2502.robot2017.OI.VARIABLE_NAME`  
-For numbers of any port (Joystick, Button, Sensor, Talon, etc) use `com.team2502.robot2017.RobotMap`.
+OI contains only static variables. Reference them with `com.team2502.robot20XX.OI.VARIABLE_NAME`  
+For numbers of any port (Joystick, Button, Sensor, Talon, etc) use `com.team2502.robot20XX.RobotMap`.
 
 ## Imports
 The import order isn't important. Let your IDE handle it when formatting.  
@@ -71,7 +72,7 @@ Whenever possible, ensure type safety.
 We use methods, not functions. Get the name right.
 
 __This part is now Deprecated__  
-Whenever you do not want a variable or method to return `null`, annotate it with ~~`@org.jetbrains.annotations.NotNull`~~ `@javax.annotation.Nonnull` from (`com.google.code.findbugs:jsr305`). When a variable or method can be null, you can annotate it with ~~`@org.jetbrains.annotations.Nullable`~~ `@javax.annotation.Nullable` from (`com.google.code.findbugs:jsr305`). 
+Whenever you do not want a variable or method to return `null`, annotate it with ~~`@org.jetbrains.annotations.NotNull`~~ `@javax.annotation.Nonnull` from `com.google.code.findbugs:jsr305`. When a variable or method can be null, you can annotate it with ~~`@org.jetbrains.annotations.Nullable`~~ `@javax.annotation.Nullable` from `com.google.code.findbugs:jsr305`. 
 
 ***
 _Formatting standards are subject to change_
