@@ -9,8 +9,8 @@ Examples:
 * `camelCase`: `helloWorld`
 * `camel_case`: `hello_world`
 
-`public fields`, `private fields` (`member variables`), `method variables`, `static variables` (class variable) and `final variables` (**not static final variables**) should use `camelCase`.  
-`static final` variables should be named in all caps split by `_` (underscores).  
+`public fields`, `private fields` (`member variables`), `method variables` (`method parameters`), `static variables` (class variable) and `final variables` (**not static final variables**) should use `camelCase`.  
+`static final` variables should use `CAMEL_CASE`.  
 
 Classes should use `CamelCase`.  
 Command classes (classes that extend `edu.wpi.first.wpilibj.command.Command`) should have their name suffixed with `Command`, command groups (classes that extend `edu.wpi.first.wpilibj.command.CommandGroup`) should have their name suffixed with `CommandG`.  
