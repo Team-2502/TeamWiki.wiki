@@ -10,7 +10,9 @@ Average time to max speed (low gear): 0.8282773189 seconds
 
 Average max speed in RPM (low gear): 557.6 RPM 
 
-Average max speed in NU/100MS (low gear): 951.64 Native Units / 100 milliseconds
+Average max speed in NU/100MS (low gear): 3781.457 Native Units / 100 milliseconds
+
+Appropriate Feed Forward gain: 0.27053062082237783
 
 Average max speed in FPS (low gear): 9.731955898 feet per second
 
