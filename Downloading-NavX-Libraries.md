@@ -14,4 +14,10 @@ Follow the instructions found [here](http://www.pdocs.kauailabs.com/navx-mxp/sof
 
 ## Step 3: Gradle Config
 
-Grab the `build.gradle` file from the `NavXDevelop` branch and put it in yours.
+```
+./gradlew resolveNativeDeps
+gradlew resolveNativeDeps
+```
+Top one for Linux/OSX, bottom for Windows
+
+Make sure that your `build.gradle` file works properly i.e contains stuff like `navx()` in it. If in doubt, ask for help on [Slack](https://team2502.slack.com)
