@@ -1,11 +1,65 @@
-**Setup**
+**Setup/Beginners**
 
-**Styling**
+Getting Started
 
+* [Java Setup](https://github.com/Team-2502/TeamWiki/wiki/Java-Setup)
+
+* [Java Basics](https://github.com/Team-2502/TeamWiki/wiki/Java-Basics)
+
+Starting to write code
+
+* [Commands and Subsystems](https://github.com/Team-2502/TeamWiki/wiki/Commands-and-Subsystems)
+
+* [Motors and Pneumatics](https://github.com/Team-2502/TeamWiki/wiki/Motors-and-Pneumatics)
+
+* [Using SmartDashboard](https://github.com/Team-2502/TeamWiki/wiki/SmartDashboard)
+
+* [Github Instructions](https://github.com/Team-2502/TeamWiki/wiki/GitHub-Instructions)
+____
+
+**Deploying**
+
+* [Building and Deploying Code](https://github.com/Team-2502/TeamWiki/wiki/Building-and-Deploying-Code)
+
+* [Deploying to a RoboRIO with a Password](https://github.com/Team-2502/TeamWiki/wiki/Deploying-to-a-roboRIO-with-a-password)
+
+* [Deploy config for IntelliJ](https://github.com/Team-2502/TeamWiki/wiki/Making-a-deploy-configuration-in-IntelliJ)
+
+* [Gradle](https://github.com/Team-2502/TeamWiki/wiki/Gradle)
+
+
+____
+**Styling/Formatting**
+
+* [Formatting](https://github.com/Team-2502/TeamWiki/wiki/Formatting)
+
+* [Code Structure](https://github.com/Team-2502/TeamWiki/wiki/Code-Structure)
+
+* [Using JavaDocs](https://github.com/Team-2502/TeamWiki/wiki/Making-a-JavaDoc-for-Your-Special-Code)
+____
+**Robot Control**
+
+* [Controlling the Robot](https://github.com/Team-2502/TeamWiki/wiki/Controlling-the-Robot)
+
+* [Using the DriverStation keyboard for robot control](https://github.com/Team-2502/TeamWiki/wiki/Experimental-way-to-use-keyboard-buttons-on-the-Driver-Station-to-do-robot-things)
+
+
+____
 **Vision**
 
+* [Setting up mDNS on the Pi](https://github.com/Team-2502/TeamWiki/wiki/Setting-up-mDNS-on-the-Pi)
+
+____
 **Sensors**
 
+* [Sensors](https://github.com/Team-2502/TeamWiki/wiki/Sensors)
+
+* [NavX](https://github.com/Team-2502/TeamWiki/wiki/NavX)
+
+* [Downloading NavX Libs](https://github.com/Team-2502/TeamWiki/wiki/Downloading-NavX-Libraries)
+
+* [Using Motion Profiling](https://github.com/Team-2502/TeamWiki/wiki/Motion-Profiling)
+____
 **Inside Jokes**
 
-[https://github.com/Team-2502/TeamWiki/wiki/Room-Microwave](Room Microwave)
+* [Room Microwave](https://github.com/Team-2502/TeamWiki/wiki/Room-Microwave)
