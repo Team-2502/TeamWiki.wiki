@@ -31,4 +31,4 @@ Generic `Commands` give the ability to have more freedom in implementation. This
 > This class defines a major component of the robot.
 A good example of a subsystem is the driveline, or a claw if the robot has one.
 
-[`Subsystems`](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/command/Subsystem.html) get activated by [`Commands`](Commands). If you use the `setDefaultCommand` method inside a subsystem's `initDefaultCommand` method, then that command will run if the subsystem isn't used in any other command at the time. This is useful for subsystems such as drivetrains that require variable input.
+[`Subsystems`](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/command/Subsystem.html) get activated by [`Commands`](Commands). If you use the `setDefaultCommand` method inside a subsystem's `initDefaultCommand` method, then that command will run if the subsystem isn't used in any other command at the time (Note: this is only if `isFinished()` returns `false`). This is useful for subsystems such as drivetrains that require variable input.
