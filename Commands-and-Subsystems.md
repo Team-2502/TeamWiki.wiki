@@ -3,7 +3,7 @@ Commands are used to control the robot, they activate [Subsystems](#Subsystems) 
 
 ## Command Types
 
-There are 4 types of command: `CommandGroup`, `InstantCommand`, `Command`, and `TimedCommand
+There are 4 types of command: `CommandGroup`, `InstantCommand`, `Command`, and `TimedCommand`
 ### InstantCommand
 
 `InstantCommand` has `protected boolean isFinished() { return true; }` by default. You can put the thing you want to do inside `initialize`. Very useful for setting pneumatic, running motors for `Button.whileHeld`, etc
