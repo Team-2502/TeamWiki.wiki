@@ -1,4 +1,4 @@
-# Java
+# Workspace Setup
 We develop the majority of our code in Java. To be able to do this, we will need Java 1.8 which is **usually** available in Self Service. However, if it is not, this page will explain how to manually install JDK 1.8 on a mac with restricted access.
 
 ## Pre-Setup
