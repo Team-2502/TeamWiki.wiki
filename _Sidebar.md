@@ -2,7 +2,7 @@
 
 Getting Started
 
-* [Java Setup](https://github.com/Team-2502/TeamWiki/wiki/Java-Setup)
+* [Workspace Setup](https://github.com/Team-2502/TeamWiki/wiki/Java-Setup)
 
 * [Java Basics](https://github.com/Team-2502/TeamWiki/wiki/Java-Basics)
 
