@@ -4,7 +4,7 @@
 
 **Java Basics and References**
 
-* [Resources](https://github.com/Team-2502/TeamWiki/wiki/Java-Resources)
+* [Learn Java Resources](https://github.com/Team-2502/TeamWiki/wiki/Java-Resources)
 
 * [Reference \(see sidebar\)](https://www.tutorialspoint.com/java/)
 
@@ -18,6 +18,8 @@
 
 
 **Starting to write code**
+
+* [Git and GitHub Basics](https://github.com/Team-2502/TeamWiki/wiki/Git-and-GitHub-Basics)
 
 * [Commands and Subsystems](https://github.com/Team-2502/TeamWiki/wiki/Commands-and-Subsystems)
 
