@@ -2,9 +2,20 @@
 
 [Workspace Setup](https://github.com/Team-2502/TeamWiki/wiki/Workspace-Setup)
 
-Java Basics
+Java Basics and References
 
 * [Resources](https://github.com/Team-2502/TeamWiki/wiki/Java-Resources)
+
+* [Reference \(see sidebar\)](https://www.tutorialspoint.com/java/)
+
+* [Most things Java 8 has to offer](https://docs.oracle.com/javase/7/docs/api/overview-summary.html)
+
+* [WPILib Documentation](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+
+* [NavX/AHRS Documentation](http://www.kauailabs.com/public_files/navx-mxp/apidocs/java/com/kauailabs/navx/frc/package-summary.html)
+
+* [CTRE/CANTalon SRX Documentation](http://www.ctr-electronics.com/downloads/api/java/html/com/ctre/package-summary.html)
+
 
 Starting to write code
 
