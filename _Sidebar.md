@@ -1,10 +1,10 @@
 **Setup/Beginners**
 
-Getting Started
+[Workspace Setup](https://github.com/Team-2502/TeamWiki/wiki/Workspace-Setup)
 
-* [Workspace Setup](https://github.com/Team-2502/TeamWiki/wiki/Workspace-Setup)
+Java Basics
 
-* [Java Basics](https://github.com/Team-2502/TeamWiki/wiki/Java-Basics)
+* [Resources](https://github.com/Team-2502/TeamWiki/wiki/Java-Resources)
 
 Starting to write code
 
