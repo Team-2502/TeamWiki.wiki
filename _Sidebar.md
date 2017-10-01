@@ -2,7 +2,7 @@
 
 [Workspace Setup](https://github.com/Team-2502/TeamWiki/wiki/Workspace-Setup)
 
-Java Basics and References
+**Java Basics and References**
 
 * [Resources](https://github.com/Team-2502/TeamWiki/wiki/Java-Resources)
 
@@ -17,7 +17,7 @@ Java Basics and References
 * [CTRE/CANTalon SRX Documentation](http://www.ctr-electronics.com/downloads/api/java/html/com/ctre/package-summary.html)
 
 
-Starting to write code
+**Starting to write code**
 
 * [Commands and Subsystems](https://github.com/Team-2502/TeamWiki/wiki/Commands-and-Subsystems)
 
