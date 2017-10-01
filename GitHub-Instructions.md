@@ -1,14 +1,50 @@
 # Branching
 
-You should have a personal branch called `develop-<github-username>`. You will merge this into `develop` when appropriate, and `develop` will be merged into `master` when appropriate. 
+Unlike 2017, you are *not* allowed to have a personal branch. Any such branch will immediately be deleted. There are only 3 types of branches:
 
-If you are working on a feature with someone else, make a new branch for it.
+* `master`
+
+* `develop`
+
+* `feature-` branches
+
+## master branch
+
+This branch *needs* to be confirmed working. You are only allowed to merge into this branch from `develop`. You are *not allowed* to merge untested/unfinished/non-functional code. *NEVER* push directly to this branch.  
+
+## develop branch
+
+This branch *ideally* works. You are allowed to directly push small changes to this branch. You are allowed to merge any branch into this branch. If you are merging `master` into this branch, something has gone very, very wrong.
+
+Small changes include, but are not limited to
+
+* Changes to Motor ID's in RobotMap
+
+* New autonomous groups
+
+* Formatting changes
+
+## feature- branches
+
+These are branches for large changes/new features. These generally include
+
+* New subsystems (no matter how big/small) and commands that go with them
+
+* Large projects such as path-following autonomous, automatic shifting, vision changes, etc.
+
+* New files directly under `com.team2502.robot2018` such as `AutoSwitcher`
+
+You can merge any branch into these branches, and you can merge these branches into any other branch, *barring* `master`. 
+
 
 # Deploying
 
-At competition, 
+At competition or other event where the robot is being driven, 
 
-* Deploy from the most trusted branch. In 2017 post-Duluth, this was `develop-ritikm`. The only reason you are deploying from this branch is because people are people and are bad about merging tested changes.
+* Initially, *you must deploy from* `master` *branch. It is the responsibility of all the programmers to ensure that master has the latest tested code*
 
-* Deploy from master, *preferably*. Of course, people won't merge and master will contain code from 2014 when we still used cRIO's.
+* If code changes are required at an event, follow this plan
+
+![Flowchart](https://i.imgur.com/TU2piBi.png)
+
 
