@@ -49,6 +49,7 @@ ____
 
 * [Setting up mDNS on the Pi](https://github.com/Team-2502/TeamWiki/wiki/Setting-up-mDNS-on-the-Pi)
 
+* [Installing ADB on the RoboRIO)(https://github.com/Team254/FRC-2017-Public/blob/41446e26a510b499602b228a0aa21d68526f4cc4/vision_app/README.md)
 ____
 **Sensors**
 
