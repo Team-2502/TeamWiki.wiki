@@ -1,6 +1,8 @@
 # Gradle
 [Gradle](http://gradle.org/) is a build assistant which has the ability to streamline the build process by running multiple tasks on build (e.g. Compiling the Code, Creating JavaDoc, Pushing Jars to Download Page. All in one command) as well as interfacing with maven to easily download dependencies.
 
+We use a custom version of gradle called GradleRIO, it can be acquired [here](https://github.com/Open-RIO/GradleRIO/releases).
+
 ## Gradle info
 If you have not [Setup Java](https://github.com/Team-2502/RobotCode2017/wiki/Java) do that now.  
 Whenever you see `gradlew` it is a reference to a different command, the definitions are as follows:
