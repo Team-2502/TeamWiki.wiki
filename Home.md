@@ -10,5 +10,5 @@ To get started on the programming team, browse through the links on the right. I
 
 ## My linux machine refuses to connect to the robot at competition over USB/Ethernet
 
-Chances are that your ethernet port/USB connection is set to DHCP and gives a **** about IPv6. To fix this, we change the Ethernet Port/USB connector to do Link Local Only and to Ignore IPv6 in the Network area of your control panel.
+Chances are that your ethernet port/USB connection is set to DHCP and requires IPv6. To fix this, we change the Ethernet Port/USB connector to do Link Local Only and to Ignore IPv6 in the Network area of your control panel.
 
