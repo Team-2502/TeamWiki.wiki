@@ -3,7 +3,17 @@
 2) Copy and paste `curl https://raw.githubusercontent.com/Team-2502/TeamWiki/master/workspace_setup.sh | sh`, then press `ENTER`
 ![Copy-paste script](https://media.giphy.com/media/3o7aCR7ZuwxJ3tew7e/giphy.gif)
 3) Wait for script to finish. Then, close terminal
-4) You now have JetBrains Toolbox, Git Kraken, and Java 8 JDK installed. Make sure to install IntelliJ by opening up JetBrains Toolbox.
+4) You now have JetBrains Toolbox, Git Kraken, and Java 8 JDK installed. 
+
+## Installing IntelliJ
+Now, you will need to install IntelliJ, a powerful IDE (Integrated Development Environment) which basically means a program to write code with. IntelliJ is mainly used for Java, the main language used for the robot.
+
+1) First, open JetBrains Toolbox (CMD+Space and type `Jetbrains Toolbox`)
+2) Next, accept the license agreement
+3) You will now need to create an account. Do so under your student email. 
+4) Make sure to activate student license
+5) Sign in for JetBrains Toolbox
+6) Click install under IntelliJ IDEA Ultimate
 
 #### Git & GitHub
 To be able to modify the project, you will need to use a Git and GitHub. These are Version Control Systems (VCS) which allows for an effective way to go back-and-forth between versions of a project. This also allows us to collaborate with ease. To start, signup for [GitHub](https://github.com/), the site that this wiki is on.
