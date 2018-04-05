@@ -20,6 +20,6 @@ Not many positive things are known as of 2017. We occasionally stumble across hi
 
 ## Donovan - 2016 - 2018
 
-Quiet but knowledgeable programmer. Often disagreeable but 
+Quiet but knowledgeable programmer. Often disagreeable but has deep knowledge on obscure low level mechanics that nobody else even realizes might possibly pose an issue. One example of this is his push to convert from doubles to floats. The only issue with this push was that figuratively every method provided to us by WPILib or CTRE or Java returns a double. 
 
 To get started on the programming team, browse through the links on the right. If you have trouble understanding anything, ask an experienced student, and they will try to clarify things for you.
